@@ -2,7 +2,7 @@
 
 This is AI-OCR'ed, with all scan errors removed and optically compared side-by-side (using the cross-eye technique). All errors and typos have been fixed, and the page order has been restored.
 
-The original source manual is attached.
+The original source manual is attached (the file: ACTION! MANUAL_text.pdf)
 
 I have reached almost 100% accuracy (_maybe_ one or two bugs slipped through) using AI and my special "cross-eye" technique.
 
